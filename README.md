@@ -1,8 +1,5 @@
-- 👋 Hi, I’m @hugoacsampaio
-- 👀 I’m interested in skiing, hiking and biking
-- 🌱 I’m currently vibe coding various apps in Python, JS, CSS, HTML and my preferred AI Coding Tool right now is Claude Code
-- 🏡 I live in Lisbon, Portugal
-<!---
-hugoacsampaio/hugoacsampaio is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 👋 Hi, I'm @hugoacsampaio
+- 🛠️ I build home automation and personal data tools in Python and JavaScript, with Claude Code
+- 🚗 [kia-connect-eu-stats](https://github.com/hugoacsampaio/kia-connect-eu-stats): read-only Kia Connect Europe stats as a CLI, Python library and local JSON API. Private data stays local.
+- 👀 Outside work: skiing, hiking and biking
+- 🌍 Lisbon, Portugal
