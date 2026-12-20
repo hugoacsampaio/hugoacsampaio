@@ -1,6 +1,6 @@
 # Hi, I'm Hugo 👋
 
-These days I build things for my own home: a Home Assistant control app, a travel planner, a 3D model of our house and a tracker for our electric car. Most of it is private for now.
+These days I build things for my own home: a financial planner and simulator, a Home Assistant control app, a travel planner, a 3D model of our house and a tracker for our electric car. Most of it is private for now.
 
 Built with Python, TypeScript, Astro, Cloudflare Workers and D1, GitHub Actions, Playwright, Vitest and Claude Code.
 
