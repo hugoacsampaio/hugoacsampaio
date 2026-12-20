@@ -1,19 +1,17 @@
 # Hi, I'm Hugo 👋
 
-I've spent three decades in software, from embedded telecoms code to leading engineering teams across several countries. Today I lead an R&D centre at Intapp in Lisbon, and I still build: home automation and personal data tools in Python and TypeScript, working with AI coding agents such as Claude Code.
+I started out writing embedded software for telecoms systems. Since then I've worked across engineering, product and enterprise IT, in Portugal, Canada and the UK. These days I lead Intapp's R&D centre in Lisbon.
 
-## Featured
+I never stopped coding. In the evenings I build things for my own home: an app to control the house, a travel planner, a tracker for our electric car. Mostly Python and TypeScript, and lately almost all of it with Claude Code. It has changed how much one person can build.
 
-- 🚗 **[kia-connect-eu-stats](https://github.com/hugoacsampaio/kia-connect-eu-stats)**: read-only Kia Connect Europe stats as a CLI, Python library and local JSON API. Your data stays on your machine.
+## What you'll find here
 
-## Tools I use
+🚗 [kia-connect-eu-stats](https://github.com/hugoacsampaio/kia-connect-eu-stats) pulls the stats from my Kia (battery, range, charging) so I can keep the history and use it in my own tools. It only reads. It never sends anything to the car.
 
-Python · TypeScript · Astro · Cloudflare Workers · Home Assistant
+## Away from the keyboard
 
-## Outside work
+Skiing, hiking and biking, whenever I can.
 
-Skiing, hiking and biking.
+## Say hello
 
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/hugosampaio)
+Find me on [LinkedIn](https://www.linkedin.com/in/hugosampaio).
