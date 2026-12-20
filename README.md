@@ -8,4 +8,6 @@ Built with Python, TypeScript, Astro, Cloudflare Workers and D1, GitHub Actions,
 
 🚗 [kia-connect-eu-stats](https://github.com/hugoacsampaio/kia-connect-eu-stats): reads my Kia's battery, range and charging, and keeps the history. It never sends anything to the car.
 
+💬 [feedback](https://github.com/hugoacsampaio/feedback): a feedback and bug-report button for my apps. One script tag adds it to a page, and every app's reports land in one Cloudflare Worker and D1 database.
+
 Outside work: skiing, hiking and biking. [LinkedIn](https://www.linkedin.com/in/hugosampaio)
