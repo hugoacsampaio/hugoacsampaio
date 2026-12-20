@@ -1,6 +1,6 @@
 # Hi, I'm Hugo 👋
 
-I work at Intapp, and in my own time I build home automation and personal data tools in Python and TypeScript, with Claude Code. Based in Lisbon, Portugal.
+I've spent three decades in software, from embedded telecoms code to leading engineering teams across several countries. Today I lead an R&D centre at Intapp in Lisbon, and I still build: home automation and personal data tools in Python and TypeScript, working with AI coding agents such as Claude Code.
 
 ## Featured
 
