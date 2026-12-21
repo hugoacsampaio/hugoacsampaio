@@ -6,6 +6,8 @@ Built with Python, TypeScript, Astro, Cloudflare Workers and D1, GitHub Actions,
 
 ## Projects
 
+Two pieces I built once and now reuse across my apps. They're public in case they save someone else the same work.
+
 🚗 [kia-connect-eu-stats](https://github.com/hugoacsampaio/kia-connect-eu-stats): reads my Kia's battery, range and charging, and keeps the history. It never sends anything to the car.
 
 💬 [feedback](https://github.com/hugoacsampaio/feedback): a feedback and bug-report button for my apps. One script tag adds it to a page, and every app's reports land in one Cloudflare Worker and D1 database.
